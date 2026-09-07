@@ -1,4 +1,4 @@
-# Jose Teco (Tequito)
+# Jose Teco (Tequitos)
 
 ## 💫 Acerca de mí
 Ingeniero de Software Fullstack apasionado por construir sistemas robustos y escalables. Me especializo en arquitecturas modernas con JavaScript/TypeScript, diseño de APIs y despliegues en la nube. Me interesa resolver problemas reales mediante soluciones limpias, pruebas automatizadas y buenas prácticas de ingeniería.
