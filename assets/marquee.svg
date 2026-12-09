@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="42" viewBox="0 0 880 42" fill="none">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05090c"/><stop offset="0.1" stop-color="#05090c" stop-opacity="0"/>
+      <stop offset="0.9" stop-color="#05090c" stop-opacity="0"/><stop offset="1" stop-color="#05090c"/>
+    </linearGradient>
+  </defs>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" letter-spacing="2.6" fill="#3f7a6b">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-880 0" dur="26s" repeatCount="indefinite"/>
+      <text x="10" y="26">NESTJS · PRISMA · POSTGRESQL · ODDO 18 · FLUTTER · REACT NATIVE · GO · LARAVEL · TENSORFLOW · DOCKER ·</text>
+      <text x="890" y="26">NESTJS · PRISMA · POSTGRESQL · ODDO 18 · FLUTTER · REACT NATIVE · GO · LARAVEL · TENSORFLOW · DOCKER ·</text>
+    </g>
+  </g>
+  <rect width="880" height="42" fill="url(#fade)"/>
+</svg>
