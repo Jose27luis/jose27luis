@@ -123,13 +123,13 @@ Respondo en menos de 24 h. WhatsApp para lo rápido, correo para lo formal.
   <a href="mailto:jtecoluisgarciajoae@gmail.com"><img src="https://img.shields.io/badge/-jtecoluisgarciajoae@gmail.com-0B1D21?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=0B1D21" alt="Correo"></a>
 </p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=jose27luis&show_icons=true&hide_border=true&bg_color=05090C&title_color=4ADE9B&text_color=9FC4BD&icon_color=F5B942&count_private=true" alt="Estadísticas de GitHub">
+<img src="https://github-stats-extended.vercel.app/api?username=jose27luis&show_icons=true&hide_border=true&bg_color=05090C&title_color=4ADE9B&text_color=9FC4BD&icon_color=F5B942&count_private=true" alt="Estadísticas de GitHub">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jose27luis&layout=compact&hide_border=true&bg_color=05090C&title_color=4ADE9B&text_color=9FC4BD&langs_count=8" alt="Lenguajes más usados">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jose27luis&layout=compact&hide_border=true&bg_color=05090C&title_color=4ADE9B&text_color=9FC4BD&langs_count=8" alt="Lenguajes más usados">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jose27luis&bg_color=05090C&color=4ADE9B&line=22D3EE&point=F5B942&hide_border=true&area=true" alt="Actividad de contribuciones">
+<img src="https://raw.githubusercontent.com/jose27luis/jose27luis/output/snake.svg" alt="Serpiente de contribuciones">
 
 <img src="./assets/footer.svg" width="100%" alt="">
 
 <p align="center"><sub>Puerto Maldonado, Perú · construido sobre el río, con café y pruebas que fallan primero</sub></p>
-<img src="https://raw.githubusercontent.com/jose27luis/jose27luis/output/snake.svg" alt="Serpiente de contribuciones">
+
