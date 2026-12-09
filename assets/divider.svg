@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="16" viewBox="0 0 880 16" fill="none">
+  <line x1="0" y1="8" x2="880" y2="8" stroke="#2f6b52" stroke-width="1.5" stroke-dasharray="8 12" opacity="0.55">
+    <animate attributeName="stroke-dashoffset" values="0;-200" dur="5s" repeatCount="indefinite"/>
+  </line>
+</svg>
