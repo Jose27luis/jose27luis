@@ -132,3 +132,4 @@ Respondo en menos de 24 h. WhatsApp para lo rápido, correo para lo formal.
 <img src="./assets/footer.svg" width="100%" alt="">
 
 <p align="center"><sub>Puerto Maldonado, Perú · construido sobre el río, con café y pruebas que fallan primero</sub></p>
+<img src="https://raw.githubusercontent.com/jose27luis/jose27luis/output/snake.svg" alt="Serpiente de contribuciones">
