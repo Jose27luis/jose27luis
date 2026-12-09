@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="90" viewBox="0 0 880 90" fill="none">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4ade9b" stop-opacity="0.18"/><stop offset="1" stop-color="#f5b942" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 50 C 140 16, 260 76, 400 50 C 540 24, 660 76, 880 40 L880 90 L0 90 Z" fill="url(#w)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-40 0;0 0" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 50 C 140 16, 260 76, 400 50 C 540 24, 660 76, 880 40" stroke="#2f6b52" stroke-opacity="0.6" fill="none" stroke-dasharray="12 9">
+    <animate attributeName="stroke-dashoffset" values="0;-210" dur="6s" repeatCount="indefinite"/>
+  </path>
+</svg>
