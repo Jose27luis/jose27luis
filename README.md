@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" width="100%" alt="Jose Luis Teco — Ingeniero de Sistemas e Informática. ERP/CRM, multi-tenant e IA en producción. Puerto Maldonado, Perú.">
+<img src="./assets/header.svg" width="100%" alt="Jose Luis Teco Garcia — Ingeniero de Sistemas e Informática. ERP/CRM, multi-tenant e IA en producción. Puerto Maldonado, Perú.">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2500&pause=800&color=4ADE9B&background=0B141A&center=false&vCenter=true&width=780&height=42&lines=Sistemas+ERP%2FCRM+en+producci%C3%B3n%2C+no+demos;Multi-tenant%2C+SUNAT%2C+RENIEC%2C+offline-first;13+sistemas+desplegados+en+6+sectores;Si+no+se+puede+medir%2C+no+est%C3%A1+terminado" alt="Sistemas ERP/CRM en producción, multi-tenant, offline-first">
 
